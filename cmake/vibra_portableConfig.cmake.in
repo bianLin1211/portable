@@ -1,0 +1,4 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/vibra_portableTargets.cmake")
+check_required_components(vibra_portable)

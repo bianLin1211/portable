@@ -1,0 +1,40 @@
+{
+  "schema": "vibra.c-discovery-map.v1",
+  "discoveries": [
+    {
+      "id": "D001",
+      "finding": "R08.6 实测范围只有 Windows x64／MSVC 19.44 Release；未提供稳定 C ABI 或原厂 DLL 二进制直接替换。",
+      "target": "R08.2"
+    },
+    {
+      "id": "D002",
+      "finding": "成员函数约定分散在对象、配置、分配与线程文档；尚无逐公开函数的统一错误/所有权契约矩阵。",
+      "target": "R08.5"
+    },
+    {
+      "id": "D003",
+      "finding": "已有并发、分配失败与生命周期验证；未取得 MSVC／GCC／Clang sanitizer 三平台压力结果或 TSAN 竞态报告。",
+      "target": "R09.6"
+    },
+    {
+      "id": "D004",
+      "finding": "端口 CI 配置和本地门禁已有证据，但未见托管四作业实跑、服务端必需检查或禁止绕过配置。",
+      "target": "R12.4"
+    },
+    {
+      "id": "D005",
+      "finding": "尚无可审计覆盖 QEMU／原生金标资产版本的自动执行链；手工三架构日志不构成持续回归。",
+      "target": "R12.5"
+    },
+    {
+      "id": "D006",
+      "finding": "已有确定性发布候选 ZIP、同机解压消费与校验和；项目自身再分发许可证和干净机器/容器验收仍缺失。",
+      "target": "R12.6"
+    },
+    {
+      "id": "D007",
+      "finding": "三套 Linux 结果来自 QEMU TCG 仿真；没有实体 x86_64、AArch64、LoongArch64 硬件验收或性能预算。",
+      "target": "R13.5"
+    }
+  ]
+}

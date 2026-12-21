@@ -1,0 +1,20 @@
+# Local CMake / MSVC build output
+/build/
+/out/
+/.vs/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Temporary local test and workbench directories
+/tools/.*/
+/web/.*/
+
+# Local logs
+*.log

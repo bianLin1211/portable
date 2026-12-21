@@ -1,0 +1,360 @@
+{
+  "schema": "vibra-native-object-evidence-input-v2",
+  "inventory": "portable/native_inventory/viengine_x64_v2.json",
+  "inventory_sha256": "211038f564aec14ad8b00bd27565f304d8c78b3f878feeef282a9dd68938bda2",
+  "status_labels": {
+    "verified": "已验证",
+    "partial": "部分验证",
+    "not_started": "未开始",
+    "excluded": "明确排除"
+  },
+  "rule_definitions": {
+    "R-PARTIAL-DOMAIN": {
+      "status": "partial",
+      "reason": "已有直接原生捕获及 portable 值级或支持域对照，证据覆盖所链接的函数/入口与已测输入；不把该范围外推为原生对象全语义、全分支、全部状态或上层调用已完全等价。",
+      "evidence": [
+        "portable/README.md"
+      ]
+    },
+    "R-NOT-STARTED-FUNCTION": {
+      "status": "not_started",
+      "reason": "尚未建立该 RVA 函数对象到 portable 实现、测试或原生冻结数据的逐项对应；仅表示对象级证据未建立，不推断功能不支持。v2 中三条经直接原生调用捕获并有指纹锚定的叶已进入可标状态的函数对象，其证据边界按部分验证记录。",
+      "evidence": [
+        "portable/NATIVE_INVENTORY.md"
+      ]
+    },
+    "R-NOT-STARTED-DATA": {
+      "status": "not_started",
+      "reason": "位于数据候选区域，尚未证明该地址实体的语义、是否参与已迁移路径及其实现/测试/排除证据，保持未开始；不推断不支持或全部有业务含义。",
+      "evidence": [
+        "portable/NATIVE_INVENTORY.md"
+      ]
+    },
+    "R-EXCLUDED-THUNK": {
+      "status": "excluded",
+      "reason": "Ghidra thunk/跳板不是独立可迁移数值算法；外部导入目标属于平台运行时依赖，内部 thunk 的有效行为归入目标函数，不由本对象重复计数。",
+      "evidence": [
+        "portable/NATIVE_INVENTORY.md",
+        "portable/ABI_COMPATIBILITY.md"
+      ]
+    },
+    "R-EXCLUDED-VTABLE": {
+      "status": "excluded",
+      "reason": "这是原生 C++ vftable 或元数据指针标签，用于对象方法/派发盘点，不是待逐值迁移的数据算法；portable 不承诺原厂 C++ 对象布局、vtable ABI 或可直接替换。",
+      "evidence": [
+        "portable/NATIVE_INVENTORY.md",
+        "portable/API_SURFACE.md"
+      ]
+    },
+    "R-EXCLUDED-CODE-LABEL": {
+      "status": "excluded",
+      "reason": "可执行节内的非函数入口标签属于 Ghidra 的基本块/内部标注，不是独立可调用入口或独立数据对象；状态归入所在函数，不用标签数量冒充函数实现。",
+      "evidence": [
+        "portable/NATIVE_INVENTORY.md"
+      ]
+    },
+    "R-EXCLUDED-METADATA": {
+      "status": "excluded",
+      "reason": "位于 PE 头、调试 tdb、资源、异常或重定位元数据区域，是镜像结构和分析元数据，不是待迁移的数值函数或业务数据；不把分析器描述字段计作 SDK 已实现项。",
+      "evidence": [
+        "portable/NATIVE_INVENTORY.md"
+      ]
+    },
+    "R-EXCLUDED-FNPTR-SLOT": {
+      "status": "excluded",
+      "reason": "指针值槽是派发关系的派生静态位置，不是独立实现对象；其目标函数由 fn 对象单独标记，槽本身仅用于调用关系/结构盘点，运行语义未验证。",
+      "evidence": [
+        "portable/NATIVE_INVENTORY.md",
+        "portable/THREAD_SAFETY.md"
+      ]
+    }
+  },
+  "partial": [
+    {
+      "id": "viengine-x64.addr.0x386280",
+      "rva": "0x386280",
+      "kind": "address_entity",
+      "mapped_to": "accumulate_nonzero_columns_u32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_nonzero_columns.cpp",
+        "portable/testdata/native_upstream_nonzero_column_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.addr.0x386c50",
+      "rva": "0x386c50",
+      "kind": "address_entity",
+      "mapped_to": "fill_interpolated_axis_gap_i32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_interior_gap.cpp",
+        "portable/testdata/native_upstream_interior_gap_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x354860",
+      "rva": "0x354860",
+      "kind": "function",
+      "mapped_to": "scaled_block_mean_u16_48x60",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_aura_grid_average.cpp",
+        "portable/testdata/native_aura_grid_average_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x354a80",
+      "rva": "0x354a80",
+      "kind": "function",
+      "mapped_to": "threshold_uint32_rows_48x60",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_aura_threshold.cpp",
+        "portable/testdata/native_aura_threshold_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x355390",
+      "rva": "0x355390",
+      "kind": "function",
+      "mapped_to": "aura_interior_column_centroid_u32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_aura_interior_centroid.cpp",
+        "portable/testdata/native_aura_interior_centroid_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x385d20",
+      "rva": "0x385d20",
+      "kind": "function",
+      "mapped_to": "weighted_index_center_f32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_weighted_center.cpp",
+        "portable/testdata/native_upstream_weighted_center_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x385ed0",
+      "rva": "0x385ed0",
+      "kind": "function",
+      "mapped_to": "weighted_index_state_i32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_weighted_state.cpp",
+        "portable/testdata/native_upstream_weighted_state_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x386130",
+      "rva": "0x386130",
+      "kind": "function",
+      "mapped_to": "histogram_rounded_f32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_float_hist.cpp",
+        "portable/testdata/native_upstream_float_hist_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x386220",
+      "rva": "0x386220",
+      "kind": "function",
+      "mapped_to": "threshold_f32_gt_mask255_in_place",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_float_threshold_mask.cpp",
+        "portable/testdata/native_upstream_float_threshold_mask_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x386390",
+      "rva": "0x386390",
+      "kind": "function",
+      "mapped_to": "accumulate_nonzero_rows_u32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_nonzero_rows.cpp",
+        "portable/testdata/native_upstream_nonzero_row_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x3863e0",
+      "rva": "0x3863e0",
+      "kind": "function",
+      "mapped_to": "rounded_signed_spread_i32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_signed_spread.cpp",
+        "portable/testdata/native_upstream_signed_spread_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x386b70",
+      "rva": "0x386b70",
+      "kind": "function",
+      "mapped_to": "fill_nonnegative_pair_ramp_i32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_pair_ramp.cpp",
+        "portable/testdata/native_upstream_pair_ramp_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x386de0",
+      "rva": "0x386de0",
+      "kind": "function",
+      "mapped_to": "centered_nonnegative_mean_i32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_sliding_mean.cpp",
+        "portable/testdata/native_upstream_sliding_mean_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387030",
+      "rva": "0x387030",
+      "kind": "function",
+      "mapped_to": "summarize_shifted_profile",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_profile_summary.cpp",
+        "portable/testdata/native_upstream_profile_summary_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387220",
+      "rva": "0x387220",
+      "kind": "function",
+      "mapped_to": "replicate_mono8_to_bgr24",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_triplet.cpp",
+        "portable/testdata/native_upstream_triplet_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387250",
+      "rva": "0x387250",
+      "kind": "function",
+      "mapped_to": "mono8_from_bgr24",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_frame.cpp"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x3872b0",
+      "rva": "0x3872b0",
+      "kind": "function",
+      "mapped_to": "mono8_masked_from_bgr24",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_native_mask.cpp",
+        "portable/testdata/native_upstream_mask_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387380",
+      "rva": "0x387380",
+      "kind": "function",
+      "mapped_to": "widen_mono8_to_f32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_widen.cpp",
+        "portable/testdata/native_upstream_widen_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x3873e0",
+      "rva": "0x3873e0",
+      "kind": "function",
+      "mapped_to": "mask_mono8_blocks32",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_native_mask.cpp",
+        "portable/testdata/native_upstream_mask_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387430",
+      "rva": "0x387430",
+      "kind": "function",
+      "mapped_to": "narrow_f32_to_u16_low16",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_narrow.cpp",
+        "portable/testdata/native_upstream_narrow_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x3874d0",
+      "rva": "0x3874d0",
+      "kind": "function",
+      "mapped_to": "round_f32_to_i32_nearest_even",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_numeric.cpp",
+        "portable/testdata/native_upstream_numeric_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387500",
+      "rva": "0x387500",
+      "kind": "function",
+      "mapped_to": "accumulate_nonnegative_i16_histogram256",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_numeric.cpp",
+        "portable/testdata/native_upstream_numeric_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387540",
+      "rva": "0x387540",
+      "kind": "function",
+      "mapped_to": "fill_shape_response",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_shape.cpp",
+        "portable/testdata/native_upstream_shape_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387740",
+      "rva": "0x387740",
+      "kind": "function",
+      "mapped_to": "shape_response_value",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_shape.cpp",
+        "portable/testdata/native_upstream_shape_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387830",
+      "rva": "0x387830",
+      "kind": "function",
+      "mapped_to": "gaussian_kernel_weights_2d",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_gaussian.cpp",
+        "portable/testdata/native_upstream_gaussian_vectors.tsv"
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x387ab0",
+      "rva": "0x387ab0",
+      "kind": "function",
+      "mapped_to": "gaussian_weighted_sample",
+      "evidence": [
+        "portable/README.md",
+        "portable/tests/validate_upstream_gaussian_sample.cpp",
+        "portable/testdata/native_upstream_gaussian_sample_vectors.tsv"
+      ]
+    }
+  ],
+  "unanchored_native_evidence": []
+}

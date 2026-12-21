@@ -1,0 +1,1001 @@
+{
+  "asset_root": "repository root",
+  "assets": [
+    {
+      "bytes": 921600,
+      "group": "frozen_native_frames",
+      "id": "raw.input_color_f1",
+      "path": "portable/testdata/input_color_f1.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "pixel_format": "bgr24_packed",
+        "role": "frozen native/upstream BGR24 input",
+        "width": 640
+      },
+      "sha256": "0403a9bc73986f985cc2a51673a6c4c82724b5fd1599f68073ede4e7254138e1"
+    },
+    {
+      "bytes": 921600,
+      "group": "frozen_native_frames",
+      "id": "raw.input_f2_900",
+      "path": "portable/testdata/input_f2_900.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "pixel_format": "bgr24_packed",
+        "role": "frozen native/upstream BGR24 input",
+        "width": 640
+      },
+      "sha256": "4a361ab5478183c689584410bbb1fabe8d3316538cdc32d3b0ff417794b8dfe0"
+    },
+    {
+      "bytes": 921600,
+      "group": "frozen_native_frames",
+      "id": "raw.input_gray_f0",
+      "path": "portable/testdata/input_gray_f0.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "pixel_format": "bgr24_packed",
+        "role": "frozen native/upstream BGR24 input",
+        "width": 640
+      },
+      "sha256": "605b62c025e2a02b1b132247a24ce9e6bec647583c4cde3e2f51e1a565004325"
+    },
+    {
+      "bytes": 921600,
+      "group": "frozen_native_frames",
+      "id": "raw.native_source_snapshot",
+      "path": "portable/testdata/native_source_snapshot.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "pixel_format": "bgr24_packed",
+        "role": "frozen native/upstream BGR24 input",
+        "width": 640
+      },
+      "sha256": "4a361ab5478183c689584410bbb1fabe8d3316538cdc32d3b0ff417794b8dfe0"
+    },
+    {
+      "bytes": 1024,
+      "group": "numeric_boundary_arrays",
+      "id": "numeric.f1x_sink_110p5",
+      "path": "portable/testdata/f1x_sink_110p5.f32",
+      "properties": {
+        "array_bytes": 1024,
+        "count": 256,
+        "element_type": "float32",
+        "endian": "little",
+        "role": "low-level boundary array; not a complete video or end-to-end workload"
+      },
+      "sha256": "9a15d1632c03de3c15c942d5a521b49c6a6c73243c196b713e72e441b94aeab5"
+    },
+    {
+      "bytes": 1024,
+      "group": "numeric_boundary_arrays",
+      "id": "numeric.f1x_sink_111p5",
+      "path": "portable/testdata/f1x_sink_111p5.f32",
+      "properties": {
+        "array_bytes": 1024,
+        "count": 256,
+        "element_type": "float32",
+        "endian": "little",
+        "role": "low-level boundary array; not a complete video or end-to-end workload"
+      },
+      "sha256": "bfbc95c041d475255b6690de5bee994dfefd4595636ca11c454ecd787f4ad052"
+    },
+    {
+      "bytes": 1024,
+      "group": "numeric_boundary_arrays",
+      "id": "numeric.f1x_sink_112p5",
+      "path": "portable/testdata/f1x_sink_112p5.f32",
+      "properties": {
+        "array_bytes": 1024,
+        "count": 256,
+        "element_type": "float32",
+        "endian": "little",
+        "role": "low-level boundary array; not a complete video or end-to-end workload"
+      },
+      "sha256": "82963c7485e015c5d5e1653a91cdcf36659ddd46b522ca8df92cb081ba4c0ddd"
+    },
+    {
+      "bytes": 1024,
+      "group": "numeric_boundary_arrays",
+      "id": "numeric.f1x_sink_116",
+      "path": "portable/testdata/f1x_sink_116.f32",
+      "properties": {
+        "array_bytes": 1024,
+        "count": 256,
+        "element_type": "float32",
+        "endian": "little",
+        "role": "low-level boundary array; not a complete video or end-to-end workload"
+      },
+      "sha256": "65dd544c2a95d6fde4e2bd4321c62dcb9dbc1758d4ff554b9ef8fae449dfe7df"
+    },
+    {
+      "bytes": 1024,
+      "group": "numeric_boundary_arrays",
+      "id": "numeric.f1x_synth_a",
+      "path": "portable/testdata/f1x_synth_a.f32",
+      "properties": {
+        "array_bytes": 1024,
+        "count": 256,
+        "element_type": "float32",
+        "endian": "little",
+        "role": "low-level boundary array; not a complete video or end-to-end workload"
+      },
+      "sha256": "efd980c626aa76d072a61925796fdbd1a013344b4c860d11c9280ebf3ed6873c"
+    },
+    {
+      "bytes": 1024,
+      "group": "numeric_boundary_arrays",
+      "id": "numeric.f1x_synth_b",
+      "path": "portable/testdata/f1x_synth_b.f32",
+      "properties": {
+        "array_bytes": 1024,
+        "count": 256,
+        "element_type": "float32",
+        "endian": "little",
+        "role": "low-level boundary array; not a complete video or end-to-end workload"
+      },
+      "sha256": "e0ef462b9623429f1b62227ae15fde15ef3af0cb20d327f50d51de1b9f01393a"
+    },
+    {
+      "bytes": 1024,
+      "group": "numeric_boundary_arrays",
+      "id": "numeric.f1x_synth_c",
+      "path": "portable/testdata/f1x_synth_c.f32",
+      "properties": {
+        "array_bytes": 1024,
+        "count": 256,
+        "element_type": "float32",
+        "endian": "little",
+        "role": "low-level boundary array; not a complete video or end-to-end workload"
+      },
+      "sha256": "8d5812ca5a743e3a773ab4a052d6f87111da0590864ad5c10f00fba574c5d253"
+    },
+    {
+      "bytes": 43315544,
+      "group": "offline_video",
+      "id": "video.kjw",
+      "path": "report_video/kjw.avi",
+      "properties": {
+        "codec": "mjpeg",
+        "container": "avi",
+        "decoded_frame_bytes": 921600,
+        "decoded_frames_observed_by_doc": 1792,
+        "duration_text": "00:00:59.73",
+        "fps_den": 1,
+        "fps_num": 30,
+        "height": 480,
+        "observed_frames_source": "portable/OFFLINE_METRICS.md",
+        "pixel_format": "yuvj420p",
+        "profile": "baseline",
+        "width": 640
+      },
+      "sha256": "f63c8290a217cc919cc881b9d0bb311ac627832740160f8482e307cb42d7c63c"
+    },
+    {
+      "bytes": 60110334,
+      "group": "offline_video",
+      "id": "video.lin_640x480_mjpeg",
+      "path": "report_video/lin_640x480_mjpeg.avi",
+      "properties": {
+        "codec": "mjpeg",
+        "container": "avi",
+        "decoded_frame_bytes": 921600,
+        "decoded_frames_observed_by_doc": 1816,
+        "duration_text": "00:01:00.53",
+        "fps_den": 1,
+        "fps_num": 30,
+        "height": 480,
+        "observed_frames_source": "portable/OFFLINE_METRICS.md",
+        "pixel_format": "yuvj420p",
+        "profile": "baseline",
+        "width": 640
+      },
+      "sha256": "0db648af96a0caa5f8c68b21a781b95682ddf0eae991b607302118040b13a276"
+    },
+    {
+      "bytes": 45766482,
+      "group": "offline_video",
+      "id": "video.sxt_640x480",
+      "path": "report_video/sxt_640x480.avi",
+      "properties": {
+        "codec": "mjpeg",
+        "container": "avi",
+        "decoded_frame_bytes": 921600,
+        "decoded_frames_observed_by_doc": 1903,
+        "duration_text": "00:01:03.43",
+        "fps_den": 1,
+        "fps_num": 30,
+        "height": 480,
+        "observed_frames_source": "portable/OFFLINE_METRICS.md",
+        "pixel_format": "yuvj420p",
+        "profile": "baseline",
+        "width": 640
+      },
+      "sha256": "8e38a77b3384bebe977da6f0c19941d85eaca9a94fff1551bc68cc52343fbe22"
+    },
+    {
+      "bytes": 46999156,
+      "group": "offline_video",
+      "id": "video.zlx",
+      "path": "report_video/zlx.avi",
+      "properties": {
+        "codec": "mjpeg",
+        "container": "avi",
+        "decoded_frame_bytes": 921600,
+        "decoded_frames_observed_by_doc": 1819,
+        "duration_text": "00:01:00.63",
+        "fps_den": 1,
+        "fps_num": 30,
+        "height": 480,
+        "observed_frames_source": "portable/OFFLINE_METRICS.md",
+        "pixel_format": "yuvj420p",
+        "profile": "baseline",
+        "width": 640
+      },
+      "sha256": "159d7bf792e144dfdc96690a08b55a03d9419f1904d5e8b2b7515952c8dad313"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.000",
+      "path": "portable/testdata/f1x_engine_stream/f0.000.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 0,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "605b62c025e2a02b1b132247a24ce9e6bec647583c4cde3e2f51e1a565004325"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.100",
+      "path": "portable/testdata/f1x_engine_stream/f0.100.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 1,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "3cf67265f0c1427bce33f6349b07b34be06a109ea042b2b53a56a5d6bb388df5"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.200",
+      "path": "portable/testdata/f1x_engine_stream/f0.200.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 2,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "27114e103501e7a695a5fcc863a98e634bdfc90427808fd9d36ad5f9be9b0028"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.300",
+      "path": "portable/testdata/f1x_engine_stream/f0.300.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 3,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "e3277d5612097e7e0a227c85b1324c5f52dd8c3dceed0f1e09611e1bbf516252"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.400",
+      "path": "portable/testdata/f1x_engine_stream/f0.400.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 4,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "9608ad687f1d47c7f4a3e6fe1cfd63fc6efe6fca872db3d23bf55a4a522454ba"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.500",
+      "path": "portable/testdata/f1x_engine_stream/f0.500.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 5,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "754bf5db18a6f02885e1c1ed3d1c3ef6046f2a8df200d5f9cecffed78122fe83"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.600",
+      "path": "portable/testdata/f1x_engine_stream/f0.600.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 6,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "18ba861d267a4853d41c2543c53e6864d1409863e083954dc1d41ade08251310"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.700",
+      "path": "portable/testdata/f1x_engine_stream/f0.700.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 7,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "31232eaafff6e46b221f7988f326b5c42d9320aba377cb6b37d13b7cf229cff2"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.800",
+      "path": "portable/testdata/f1x_engine_stream/f0.800.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 8,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "a53e16905e632f3e3efe20c29254077087480f549fae08f0f7961ba7c8f42d39"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f0.900",
+      "path": "portable/testdata/f1x_engine_stream/f0.900.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 9,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "a359d2d4a62b17274c579e60fff811da935a808451fd933e153878c96c0eb6d4"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.000",
+      "path": "portable/testdata/f1x_engine_stream/f1.000.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 10,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "8a911dcd46491b3939b3346118551073a9afffacc8ca368d5ef1854ba31a8742"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.100",
+      "path": "portable/testdata/f1x_engine_stream/f1.100.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 11,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "85b6c873d877151001b21e283399baabff40d1190d328577f8721a87f0361cce"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.200",
+      "path": "portable/testdata/f1x_engine_stream/f1.200.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 12,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "9050dfce28bbde4d4c883ca8e8e93259aa1353afa2d8ec1d8c508a8d301100d0"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.300",
+      "path": "portable/testdata/f1x_engine_stream/f1.300.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 13,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "b5b495583030d8e1e4a8323f3be29d494cfa39d663c361d25c0d3e8a2ee20756"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.400",
+      "path": "portable/testdata/f1x_engine_stream/f1.400.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 14,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "61f0046a9d78f9be3ab8a79e4c0d3e2f105e36a90e25705fb74fb6b5bb6f4f65"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.500",
+      "path": "portable/testdata/f1x_engine_stream/f1.500.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 15,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "08e8fc08ecf8de192cbd65d61972fd12acfdfcdbe8486f34b1bb699d57619f4f"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.600",
+      "path": "portable/testdata/f1x_engine_stream/f1.600.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 16,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "2f30377055c3afb5e047500c9a5b7be4f82f6c0fb15b8e3a9d2140bf62aca789"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.700",
+      "path": "portable/testdata/f1x_engine_stream/f1.700.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 17,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "ff3a597b923317d2b8f90e603ac9583d2ccbf8c16afaebce2c153b41f389fcea"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.800",
+      "path": "portable/testdata/f1x_engine_stream/f1.800.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 18,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "e12275a7dbfb6b9e23e4b4c05042ac0d66d091b43a9130cd713f44c9e7f1d757"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f1.900",
+      "path": "portable/testdata/f1x_engine_stream/f1.900.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 19,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "9b295652112a03119f1825f305607b89f990ec5df6e957331844f2a17a569ae2"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.000",
+      "path": "portable/testdata/f1x_engine_stream/f2.000.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 20,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "e26424e540d3574f039654276b1623a6a02ac3682716262caaacbc31511de732"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.100",
+      "path": "portable/testdata/f1x_engine_stream/f2.100.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 21,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "f1c225d7fad55d0b9419c8aea5e50ce1a4875ff014605e28afcaa6495e8c9a94"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.200",
+      "path": "portable/testdata/f1x_engine_stream/f2.200.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 22,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "63919229d189b3aab42bfbc9b5433f60b96956fdb63f0c24507bf164102cfddc"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.300",
+      "path": "portable/testdata/f1x_engine_stream/f2.300.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 23,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "728b70c282b53ff4abe7f985e8de11e9cb967d83eaa91023718c8a45dde3790e"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.400",
+      "path": "portable/testdata/f1x_engine_stream/f2.400.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 24,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "a68788c1a71cfa158576c4e19fb9fb867602314d57c094f4ca8664fa8d9c1371"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.500",
+      "path": "portable/testdata/f1x_engine_stream/f2.500.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 25,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "94a06451bd44d1c29cec160240d8917cc68b569b208b5b1bcf4e6ff2f04b2e99"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.600",
+      "path": "portable/testdata/f1x_engine_stream/f2.600.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 26,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "fd198fe14bb4472370c3baf957617c0d6ce798ee65bedbee0c73eedbef9cd5a6"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.700",
+      "path": "portable/testdata/f1x_engine_stream/f2.700.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 27,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "cbc261a678afde110c2c42535dad47d4605e193dbc6231c673eeafc7381de3e4"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.800",
+      "path": "portable/testdata/f1x_engine_stream/f2.800.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 28,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "989af812156a255294cf8ab85686d7c559c3378a651fd71b7462bdd7a1d46b47"
+    },
+    {
+      "bytes": 921600,
+      "group": "stateful_raw_sequence",
+      "id": "stream.f2.900",
+      "path": "portable/testdata/f1x_engine_stream/f2.900.bgr",
+      "properties": {
+        "bytes_per_row": 1920,
+        "channels": 3,
+        "frame_bytes": 921600,
+        "height": 480,
+        "nominal_fps": 30,
+        "pixel_format": "bgr24_packed",
+        "sequence_index": 29,
+        "sequence_length": 30,
+        "width": 640
+      },
+      "sha256": "4a361ab5478183c689584410bbb1fabe8d3316538cdc32d3b0ff417794b8dfe0"
+    },
+    {
+      "bytes": 436928,
+      "group": "derived_media_variants",
+      "id": "derived.sxt_1280x720_mjpeg_15fps",
+      "path": "portable/benchmarks/media_v1/sxt_1280x720_mjpeg_15fps.avi",
+      "properties": {
+        "codec": "mjpeg",
+        "container": "avi",
+        "decoded_frame_bytes": 1382400,
+        "decoded_frames": 16,
+        "derivation_recipe": "sxt_640x480.avi first five seconds; map_metadata -1; bitexact; explicit scale/fps and codec",
+        "derived": true,
+        "fps_den": 1,
+        "fps_num": 15,
+        "height": 720,
+        "pixel_format": "yuvj420p",
+        "role": "controlled upscaled geometry variant; no new scene detail",
+        "role_tag": "controlled_derived_not_native_capture",
+        "width": 1280
+      },
+      "sha256": "245efae79289697571faa2964c8cddd9fb8928c2e8ec4a56177753298ee9899f"
+    },
+    {
+      "bytes": 8972,
+      "group": "derived_media_variants",
+      "id": "derived.sxt_160x120_h264_25fps",
+      "path": "portable/benchmarks/media_v1/sxt_160x120_h264_25fps.mp4",
+      "properties": {
+        "codec": "h264",
+        "container": "mp4",
+        "decoded_frame_bytes": 28800,
+        "decoded_frames": 50,
+        "derivation_recipe": "sxt_640x480.avi first five seconds; map_metadata -1; bitexact; explicit scale/fps and codec",
+        "derived": true,
+        "fps_den": 1,
+        "fps_num": 25,
+        "height": 120,
+        "pixel_format": "yuv420p",
+        "profile": "constrained_baseline",
+        "role": "controlled smaller geometry and temporal subsample variant",
+        "role_tag": "controlled_derived_not_native_capture",
+        "width": 160
+      },
+      "sha256": "a560ade002da3d1be6f960efc13069779ae5bd284214bec2388b15e323cbfcfb"
+    },
+    {
+      "bytes": 620320,
+      "group": "derived_media_variants",
+      "id": "derived.sxt_320x240_gray8_rawvideo_5fps",
+      "path": "portable/benchmarks/media_v1/sxt_320x240_gray8_rawvideo_5fps.avi",
+      "properties": {
+        "codec": "rawvideo",
+        "container": "avi",
+        "decoded_frame_bytes": 76800,
+        "decoded_frames": 8,
+        "derivation_recipe": "sxt_640x480.avi first five seconds; map_metadata -1; bitexact; explicit scale/fps and codec",
+        "derived": true,
+        "fps_den": 1,
+        "fps_num": 5,
+        "height": 240,
+        "pixel_bit_depth": 8,
+        "pixel_format": "gray",
+        "role": "controlled eight-bit grayscale source; conversion to packed BGR24 is external FFmpeg preprocessing",
+        "role_tag": "controlled_derived_not_native_capture",
+        "width": 320
+      },
+      "sha256": "44ab352a0c0542d468c376210b4d5878c12c2eff9e4675175b66ff4aefbd24dd"
+    },
+    {
+      "bytes": 30040,
+      "group": "derived_media_variants",
+      "id": "derived.sxt_320x240_mpeg4_10fps",
+      "path": "portable/benchmarks/media_v1/sxt_320x240_mpeg4_10fps.avi",
+      "properties": {
+        "codec": "mpeg4",
+        "container": "avi",
+        "decoded_frame_bytes": 115200,
+        "decoded_frames": 32,
+        "derivation_recipe": "sxt_640x480.avi first five seconds; map_metadata -1; bitexact; explicit scale/fps and codec",
+        "derived": true,
+        "fps_den": 1,
+        "fps_num": 10,
+        "height": 240,
+        "pixel_format": "yuv420p",
+        "profile": "simple",
+        "role": "controlled intermediate geometry, codec and frame-rate variant",
+        "role_tag": "controlled_derived_not_native_capture",
+        "width": 320
+      },
+      "sha256": "ef468d1400a30895058663b84f9167232dbf5eb4d8be32dad0a469b2879008ea"
+    }
+  ],
+  "configs": [
+    {
+      "evidence": [
+        "portable/OFFLINE_METRICS.md"
+      ],
+      "id": "offline_video.default_migrated_slice",
+      "input_format": "ffmpeg-decoded packed BGR24, 640x480, stride 1920",
+      "input_groups": [
+        "offline_video"
+      ],
+      "parameters": {
+        "analyzer": "DefaultStreamAnalyzer(640,480) default observed taps",
+        "f1x": "default constructor options, no ROI/threshold/LUT override",
+        "reset": "fresh analyzer per video; no midstream reset",
+        "rotation": 0,
+        "spectrum_length": 128,
+        "timestamp": "uniform synthetic frame_index/fps; not container PTS"
+      },
+      "path": "four frozen AVIs decoded by documented FFmpeg to packed BGR24 -> DefaultStreamAnalyzer default F1X/128-point spectrum -> ProcDT default tier",
+      "verified_scope": "migrated offline default scalar/frequency/period stream, output TSV contract observed in Round97; decoder not native-golden certified"
+    },
+    {
+      "evidence": [
+        "portable/testdata/f1x_engine_stream/SHA256SUMS.txt",
+        "portable/OFFLINE_METRICS.md"
+      ],
+      "id": "native_raw.default_stream",
+      "input_format": "packed BGR24, 640x480, stride 1920, raw bytes",
+      "input_groups": [
+        "frozen_native_frames",
+        "stateful_raw_sequence"
+      ],
+      "parameters": {
+        "analyzer": "DefaultStreamAnalyzer(640,480) default observed taps",
+        "state": "fresh instance per workload; sequence order is numeric suffix, not filesystem order",
+        "timestamps": "caller-supplied monotonic binary64; for video regression uniform frame_index/30"
+      },
+      "path": "single-frame probes or ordered 30-frame sequence -> DefaultStreamAnalyzer default configuration",
+      "verified_scope": "input bytes and migrated stream kernels only; corpus selection does not assert every selected frame already has a native/portable full-chain golden"
+    },
+    {
+      "evidence": [
+        "portable/testdata/"
+      ],
+      "id": "numeric_boundary.low_level_only",
+      "input_format": "256 little-endian float32 values (1024 bytes)",
+      "input_groups": [
+        "numeric_boundary_arrays"
+      ],
+      "parameters": {
+        "count": 256,
+        "type": "float32",
+        "usage": "regression/boundary inputs where an existing registered validator consumes the named asset; no new end-to-end benchmark semantics"
+      },
+      "path": "direct low-level numeric kernels; not fed to analyzer as a video frame",
+      "verified_scope": "boundary array provenance only; does not claim all seven arrays have current native outputs or that they exercise a complete pipeline"
+    },
+    {
+      "evidence": [
+        "portable/benchmarks/make_media_v1.py",
+        "unified/explore/c_round108/validate.log"
+      ],
+      "id": "offline_video.derived_controlled_slice",
+      "input_format": "FFmpeg-decoded at declared geometry/fps, decoded gray or planar YUV converted by FFmpeg to packed BGR24; bytes_per_row=3*width",
+      "input_groups": [
+        "derived_media_variants"
+      ],
+      "parameters": {
+        "analyzer": "DefaultStreamAnalyzer(width,height) with geometry from each asset; width is a positive multiple of 8 and height at least 5",
+        "f1x": "default constructor options, no ROI/threshold/LUT override",
+        "reset": "fresh analyzer per clip; no midstream reset",
+        "rotation": 0,
+        "spectrum_length": 128,
+        "timestamp": "uniform synthetic frame_index/nominal fps from recorded metadata; not container PTS"
+      },
+      "path": "controlled video variant -> FFmpeg decode and BGR24 conversion -> DefaultStreamAnalyzer(width,height) observed taps -> default migrated scalar/spectrum/ProcDT slice",
+      "verified_scope": "controlled derived coverage of geometry/codec/fps roles only; reproduce_equal and metadata decode checked for fixtures, not native SDK output equivalence, color conversion accuracy or frame-by-frame golden coverage"
+    },
+    {
+      "evidence": [
+        "portable/timed_default_stream.hpp",
+        "portable/engine_clock.hpp"
+      ],
+      "id": "native_raw.timed_default_stream",
+      "input_format": "packed BGR24 640x480 direct raw bytes; distinct from offline decode and from low-level arrays",
+      "input_groups": [
+        "frozen_native_frames",
+        "stateful_raw_sequence"
+      ],
+      "parameters": {
+        "baseline_counter_seconds": 1.0,
+        "counter_frequency_hz": 10000000.0,
+        "reset": "new timed instance per workload; no midstream reset",
+        "startup_counter_ticks": 0,
+        "startup_timestamp": 0.0,
+        "stream": "default observed taps and default F1X/spectrum/ProcDT slice",
+        "suggested_ticks": "333333,666666,... integer QPC-domain ticks for nominal 30 Hz synthetic pacing",
+        "suggested_timestamp": "frame_index/30.0 binary64"
+      },
+      "path": "TimedDefaultStreamAnalyzer(640,480,10000000.0,1.0) -> start_engine(0,0.0) -> ordered push(frame,ticks,timestamp)",
+      "verified_scope": "selected counter/timestamp intent exercising the existing timed public wrapper; configuration entry alone is not a new runtime or native full-chain result"
+    }
+  ],
+  "counts": {
+    "derived_media_variants": 4,
+    "frozen_native_frames": 4,
+    "numeric_boundary_arrays": 7,
+    "offline_video": 4,
+    "stateful_raw_sequence": 30
+  },
+  "schema": "vibra-benchmark-corpus-v1",
+  "scope": "R11.1 selected immutable inputs and configuration intent for current migrated default slice; not performance results or native whole-chain acceptance",
+  "selection_limits": [
+    "All four real videos are MJPEG/yuvj420p, 640x480, 30 fps AVI: content and length vary, codec/resolution/fps do not.",
+    "Raw BGR24 and float32 assets cover frozen native frames, a 30-frame ordered stream and numeric boundaries; they are not extra camera formats.",
+    "Only default migrated scalar/frequency/period stream has an offline end-to-end config here. Other F1X modes, Aura generation, reports, realtime and other formats remain outside R11.1 selection.",
+    "Selected inputs are not a claim that a complete golden exists for every file. Freezing native/portable outputs is R11.2 onward."
+  ],
+  "version": "1.0.0"
+}

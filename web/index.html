@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vibra 便携报告工作台 · 部分覆盖预览</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">VIBRAIMAGE PORTABLE · WINDOWS FIRST</p>
+      <h1>让测量跑起来，<span>让证据看得见。</span></h1>
+      <p class="lede">上传视频、使用浏览器摄像头，或将本地视频回放送入实时分析，由已移植的默认 C++ 流内核计算，并下载实测 TSV；实时摄像头入口保留最新原始帧预览。</p>
+    </div>
+    <div id="health" class="health" role="status">正在检查本地引擎…</div>
+  </header>
+
+  <main>
+    <section class="notice" aria-label="覆盖范围">
+      <strong>部分覆盖预览</strong>
+      <span>当前保留默认检测流、离线上传、实时回放/摄像头入口和任务历史。核心验收是真实产出旧报告所需的 <b>_M.xml 测量因子</b>与 <b>_histH.xml 直方测量数据</b>；目前尚未接通，页面便携统计不能代替它们。实验分支、文档派生报告及趋势/FFT/空间诊断图已移除。</span>
+    </section>
+
+    <div class="tabs" role="tablist" aria-label="输入方式">
+      <button id="tab-upload" role="tab" aria-selected="true" aria-controls="panel-upload">上传视频</button>
+      <button id="tab-live" role="tab" aria-selected="false" aria-controls="panel-live">实时检测</button>
+      <span class="tab-line">本地回环 · 无需登录</span>
+    </div>
+
+    <section id="panel-upload" class="panel" role="tabpanel" aria-labelledby="tab-upload">
+      <div class="panel-copy">
+        <p class="kicker">01 / OFFLINE</p>
+        <h2>视频变成可追溯报告</h2>
+        <p>调用成熟的离线适配器解码视频、向 C++ 驱动送入 BGR24 帧；工作台读取解码帧的真实 PTS，归一化首帧时间并保留后续间隔。</p>
+      </div>
+      <form id="upload-form" class="drop">
+        <label for="video">选择视频文件</label>
+        <input id="video" name="video" type="file" accept="video/*,.avi,.mov,.mkv,.webm,.m4v,.mjpeg" required>
+        <p class="hint">AVI / MP4 / MOV 等 · 最大 256 MiB · 视频仅在本机处理</p>
+        <button id="upload-btn" class="primary" type="submit">开始离线分析 <span>→</span></button>
+      </form>
+    </section>
+
+    <section id="panel-live" class="panel hidden" role="tabpanel" aria-labelledby="tab-live">
+      <div class="panel-copy">
+        <p class="kicker">02 / LIVE</p>
+        <h2>摄像头或本地回放送入流内核</h2>
+        <p>摄像头路线将画面缩至 320×240 RGBA，转换为紧凑 BGR24：首帧探测浏览器逐帧元数据，优先使用有限的 <code>captureTime</code>（毫秒）；非摄像头视频源若无此字段则使用有限的 <code>mediaTime</code>（秒），两者都缺失才退回实际处理耗时。换算为秒并归一化首样本后随任务保存，不是摄像头硬件 PTS。本地回放路线使用浏览器解码与呈现帧 <code>mediaTime</code>。</p>
+        <div class="live-controls">
+          <label>目标采样
+            <select id="live-fps"><option value="8">8 fps</option><option value="12" selected>12 fps</option><option value="15">15 fps</option></select>
+          </label>
+          <button id="live-start" class="primary" type="button">开启摄像头并分析</button>
+          <button id="live-stop" class="secondary" type="button" disabled>停止并生成报告</button>
+        </div>
+        <p class="hint">浏览器授权是摄像头必需条件。优先采用逐帧 captureTime，缺失时依首帧探测结果退回呈现帧 mediaTime 或处理到达耗时，三者都非摄像头硬件 PTS。</p>
+        <div class="replay-controls">
+          <label for="live-video-file">或回放一个浏览器可解码的视频</label>
+          <input id="live-video-file" type="file" accept="video/*,.webm,.mp4,.mov,.mkv">
+          <button id="replay-start" class="secondary" type="button">按 0.5× 回放并实时分析</button>
+        </div>
+        <p class="hint">回放路线由浏览器真实解码并呈现视频，送入呈现帧的 mediaTime（归一化首采样，保留间隔）；不是离线全帧扫描，也不是摄像头硬件采集。处理跟不上时可能只分析部分呈现帧；可先停止再换来源。</p>
+      </div>
+      <div class="capture">
+        <video id="camera" playsinline muted></video>
+        <div id="camera-empty">摄像头画面将在这里出现</div>
+      </div>
+      <canvas id="capture-canvas" width="320" height="240" hidden></canvas>
+    </section>
+
+    <section class="history" aria-label="本地历史报告">
+      <div class="history-head"><p class="kicker">LOCAL HISTORY</p><span id="history-note">正在读取本地任务…</span></div>
+      <div id="history-list" class="history-list"></div>
+    </section>
+
+    <section id="job-card" class="job-card hidden" aria-live="polite">
+      <div class="job-head">
+        <div><p class="kicker">MEASURED OUTPUT</p><h2 id="job-title">分析任务</h2></div>
+        <span id="job-state" class="state">排队中</span>
+      </div>
+      <p id="job-error" class="error hidden" role="alert"></p>
+      <div id="job-progress" class="progress"></div>
+      <div id="metrics" class="metrics"></div>
+      <div id="artifacts" class="artifacts hidden">
+        <h3>下载实测产物</h3>
+        <div id="downloads" class="downloads"></div>
+        <div class="charts">
+          <figure id="preview-figure" class="hidden"><figcaption>最新摄像头原始帧预览 · preview.png</figcaption><img id="preview-img" alt="实时摄像头上一帧的原始 RGB 预览，不是检测结果图"></figure>
+        </div>
+      </div>
+      <p id="job-note" class="hint"></p>
+    </section>
+
+    <section class="flow" aria-label="处理链">
+      <div><span>01</span><strong>采集</strong><small>上传 / 摄像头 / 回放</small></div>
+      <div><span>02</span><strong>C++ 流内核</strong><small>F1X · 频谱 · ProcDT</small></div>
+      <div><span>03</span><strong>可追溯数据</strong><small>24 列 TSV + SHA-256</small></div>
+      <div><span>04</span><strong>部分报告</strong><small>XML · PNG · 清单</small></div>
+    </section>
+  </main>
+  <footer>VibraImage SDK portable migration · 本地实验工作台 · 不调用原厂 DLL/PDF 渲染器</footer>
+</body>
+</html>

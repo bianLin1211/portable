@@ -1,0 +1,8 @@
+# Native Windows x64 capture, target frame 30, six Aura views from two groups.
+# tag	c center_column	center_position	c2 center_position_pixels
+aura_state_g0_j0_	29	319
+aura_state_g0_j1_	29	315
+aura_state_g0_j2_	24	257
+aura_state_g1_j0_	30	321
+aura_state_g1_j1_	30	321
+aura_state_g1_j2_	24	257

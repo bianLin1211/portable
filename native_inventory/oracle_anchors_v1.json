@@ -1,0 +1,64 @@
+{
+  "schema": "vibra-native-oracle-anchors-v1",
+  "module": {
+    "id": "viengine-x64",
+    "sha256": "5b58bde149b27d0d48acae17304d8cd98d67d09cbea929e8b81b6635c3de977f",
+    "image_base": "0x180000000"
+  },
+  "anchors": [
+    {
+      "id": "viengine-x64.fn.0x386220",
+      "rva": "0x386220",
+      "name": "threshold_f32_gt_mask255_in_place",
+      "provenance": "Direct native calls captured in Round56 from this fixed DLL RVA; Ghidra v1 function list did not define this entry. The hash-bound validator and nonempty native vector anchor identity and scope; this is not a recovered Ghidra prototype, body boundary, or proof of all branches.",
+      "evidence": [
+        {
+          "path": "portable/tests/validate_upstream_float_threshold_mask.cpp",
+          "size_bytes": 10851,
+          "sha256": "7e002a48159154ea038ffd65d47e9eda9d3b9dcd782aa99328f52a13fdea285c"
+        },
+        {
+          "path": "portable/testdata/native_upstream_float_threshold_mask_vectors.tsv",
+          "size_bytes": 4959362,
+          "sha256": "8ffc0d5d23aef28e4a52eb48e2b2a6880a55b63d1421ac632cfbafcfbd907c1e"
+        }
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x386390",
+      "rva": "0x386390",
+      "name": "accumulate_nonzero_rows_u32",
+      "provenance": "Direct native calls captured in Round58 from this fixed DLL RVA; Ghidra v1 function list did not define this entry. The hash-bound validator and nonempty native vector anchor identity and scope; this is not a recovered Ghidra prototype, body boundary, or proof of all branches.",
+      "evidence": [
+        {
+          "path": "portable/tests/validate_upstream_nonzero_rows.cpp",
+          "size_bytes": 11185,
+          "sha256": "3cc84c35f6c0fa24c39acdd15a6bfe7e8997edb692ff0a5c041a944e353a9baa"
+        },
+        {
+          "path": "portable/testdata/native_upstream_nonzero_row_vectors.tsv",
+          "size_bytes": 5029669,
+          "sha256": "b6e407cc93f9446468a822831375e6ef40fa62c62eb066aed76d377ef4fce335"
+        }
+      ]
+    },
+    {
+      "id": "viengine-x64.fn.0x3874d0",
+      "rva": "0x3874d0",
+      "name": "round_f32_to_i32_nearest_even",
+      "provenance": "Direct native calls captured in Round45 from this fixed DLL RVA; Ghidra v1 function list did not define this entry. The hash-bound validator and nonempty native vector anchor identity and scope; this is not a recovered Ghidra prototype, body boundary, or proof of all branches.",
+      "evidence": [
+        {
+          "path": "portable/tests/validate_upstream_numeric.cpp",
+          "size_bytes": 12647,
+          "sha256": "aba2d9f789be3ba94277c60922b0596c53794456da0332a5c1afa360c2a5a595"
+        },
+        {
+          "path": "portable/testdata/native_upstream_numeric_vectors.tsv",
+          "size_bytes": 151568,
+          "sha256": "d9cffb0e9a3e34d5aa25b69530e3d1a4427aca83b9d17c966a657062ee3054e6"
+        }
+      ]
+    }
+  ]
+}
